@@ -9,6 +9,13 @@
 
 <body>
     <p>Form add new product</p>
+    <form action="/api/items" method="POST" enctype="multipart/form-data">
+        <input type="text" name="item_title" placeholder="Product Title" required>
+        <select name="dept"><option value="apparel">Apparel</option></select>
+        <input type="number" name="cost" step="0.01" placeholder="Price" required>
+        <input type="file" name="photo" accept="image/*">
+        <button type="submit">Save Item</button>
+    </form>
 </body>
 
 </html>
